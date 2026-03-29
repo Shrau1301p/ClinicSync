@@ -1,0 +1,7 @@
+{
+  "name": "frontend-clinicsync",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
